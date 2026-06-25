@@ -1,0 +1,100 @@
+Character,Binary Gender Guess,Normal Eye,Powers Eye,Normal Hair,Powered Hair,Height (in.),Powered Height (in.),Weight (lbs.),Powered Weight,Intelligence,Strength,Speed,Durability,EP,FS,Total
+Ant-Man (SL),m,Blue,,Reddish-Blond,,72,,190,,4,2,2,2,3,2,15
+Black Panther,m,Brown,,Black*,,72,,185,,5,3,2,3,3,5,21
+Captain America,m,Blue,,Blond,,74,,240,,3,3,2,3,1,7,19
+Captain Marvel (GV),m,Blue,,Blond,White,74,,195,,2,4,7,5,6,3,27
+Falcon,m,Brown,,Black,,74,,240,,2,2,3,2,1,4,14
+Hawkeye,m,Blue,,Blond,,75,,230,,2,2,2,2,1,4,13
+Hulk/Bruce Banner,m,Brown,Green,Brown,Green,69,84,128,1040,6,7,3,7,1,4,28
+Iron Man,m,Blue,,Black ,,73,,225,,6,6,5,6,6,3,32
+Hank Pym,m,Blue,,Blond,,71,,185,,6,2,3,2,4,2,19
+Quicksilver,m,Blue,,Silver,,71,,175,,2,2,5,3,1,3,16
+Scarlet Witch,f,Blue,,Auburn,,67,,130,,3,2,2,2,5,3,17
+She-Hulk,f,Green,,Green,,79,,650,,3,6,2,5,1,3,20
+Thor,m,Blue,,Blond,,75,,640,,2,7,7,6,6,4,32
+Vision,m,Red,,None,,75,,300,0-90 tons*,4,4,3,5,4,3,23
+Warbird,f,Blue,,Blond,,71,,120,,3,4,5,4,5,4,25
+Wasp,f,Blue,,Auburn,,64,,110,,2,2,3,2,4,3,16
+Wonder Man,m,Red,,Gray,None,74,,380,,4,6,4,6,1,2,23
+Edwin Jarvis,m,Blue,,Black,,71,,160,,,,,,,,
+Rick Jonas,m,Brown,,Brown,,69,,165,,,,,,,,
+"""Thunderbolt"" Ross",m,Blue,,White,,72,,245,,,,,,,,
+Dr. Leonard Samson,m,Blue,,Green,,78,,380,,3,6,2,6,1,2,20
+Abomination,m,Green,,None,,80,,980,,2,7,3,6,1,2,21
+Destroyer,*,None,,None,,78,,850,,1,7,2,7,6,2,25
+Enchantress,f,Green,,Blond,,75,,450,,2,2,2,3,5,2,16
+Kang,m,Brown,,Brown,,76,,215,,4,2,7,5,6,4,28
+Loki,m,Green,,Black-Gray,,76,,525,,4,5,2,5,6,1,23
+Red Skull,m,Blue,,None,,74,,240,,5,3,2,3,1,6,20
+Sentient Armor,*,None,,None,,78,,425,,2,6,5,6,6,2,27
+Temugin,m,Brown,,None,,70,,170,,5,3,2,3,6,6,25
+Thanos,m,Red,,None,,79,,985,,6,7,7,7,6,4,37
+Ultron,m,None,,None,,72,,535,,4,6,2,7,5,4,28
+Human Torch,m,Blue,,Blond,,70,,170,,2,2,5,2,5,3,19
+Invisible Woman,f,Blue,,Blond,,66,,120,,3,2,3,5,5,3,21
+Mr. Fantastic,m,Brown,,Brown,,73,,180,,6,2,2,5,1,3,19
+Thing,m,Blue,,Brown,None,72,,500,,2,6,2,6,1,5,22
+Namor,m,Blue-Gray,,Black,,74,,320,,2,6,3,6,2,3,22
+Silver Surfer,m,White,,None,,76,,Unknown,,3,7,7,6,7,2,32
+Alicia Masters,f,Blue,,Reddish-Blond,,64,,110,,,,,,,,
+Franklin Richards,m,Blue,,Blond,,41,,40,,,,,,,,
+Doctor Doom,m,Brown,,Brown,,74,,225,,6,4,5,6,6,4,31
+Galactus,m,Unknown,,Black,,357,,40124.13,,7,7,7,7,7,1,36
+Super-Skrull,m,Green,,None,,72,,625,,2,6,5,6,6,4,29
+Black Widow (NR),f,Green,,Red-Auburn,,67,,125,,3,2,2,2,3,5,17
+Black Widow (YB),f,Blue,,Blond,,67,,135,,3,2,2,2,3,5,17
+Blade,m,Brown,,Black,,74,,180,,3,2,2,2,1,5,15
+Luke Cage,m,Brown,,Black,,78,,425,,2,4,2,5,1,4,18
+Daredevil,m,Blue,,Red,,72,,200,,3,2,2,2,1,5,15
+Doctor Strange,m,Gray,,Black,,74,,180,,4,2,7,3,6,3,25
+Elektra,f,Blue-Black,,Black,,69,,130,,3,2,2,3,1,6,17
+Nick Fury,m,Brown,,Brown,,73,,225,,3,2,2,2,1,6,16
+Ghost Rider (JB),m,Blue,Red Flame,Reddish-Blond,None,62,74,180,Unknown,2,4,4,5,3,2,20
+Iron Fist (DR),m,Blue,,Blond,,71,,175,,3,2,2,3,2,6,18
+Jessica Jones,f,Brown,,Auburn,,67,,124,,2,4,3,4,1,3,17
+Marvel Boy,m,Black,,White,,70,,165,,4,5,2,5,1,6,23
+Punisher,m,Blue,,Black,,72,,200,,2,2,2,2,1,6,15
+Shang-Chi,m,Brown,,Black,,70,,175,,3,2,2,2,1,5,15
+War Machine,m,Brown,,Brown,,72,,210,,3,2,2,2,3,5,17
+Bullseye,m,Blue,,Blond,,72,,185,,2,2,2,3,1,5,15
+Kingpin,m,Blue,,None,,79,,450,,3,3,2,2,1,5,16
+Spider-Man,m,Brown,,Brown,,70,,165,,4,4,3,3,1,4,19
+Black Cat,f,Green,,Platinum Blond,,70,,120,,2,2,2,2,1,3,12
+Ezekiel,m,Blue,,White,,72,,180,,3,4,3,3,1,2,16
+J.J.J.,m,Blue,,Black,,71,,210,,,,,,,,
+Doctor Octopus,m,Brown,,Brown,,69,,245,,5,2,3,2,1,4,17
+May Parker,f,Blue,,Gray,,67,,120,,,,,,,,
+Ben Parker,m,Blue,,Gray,,69,,150,,,,,,,,
+MJ Watson,f,Green,,Red,,68,,120,,,,,,,,
+Electro,m,Blue,,Reddish-Brown,,71,,165,,2,2,2,3,5,2,16
+Green Goblin (NO2),m,Blue,,Reddish Brown,,71,,185,,4,4,3,4,1,3,19
+Kraven,m,Brown,,Black,,75,,220,,3,3,2,4,1,3,16
+Lizard,m,Blue,Red,Brown,None,71,,175,,5,4,2,5,1,2,19
+Morlun,m,Red,,Black,,74,,175,,3,4,3,3,1,4,18
+Mysterio,m,Blue,,Black,,71,,175,,4,2,2,2,1,2,13
+Rhino,m,Brown,,Brown,,77,,710,,1,6,2,6,1,2,18
+Sandman,m,Brown,,Brown,,73,,240,450,2,6,2,6,1,2,19
+Venom (EB),m*,Blue,White,Reddish-Blond,None,75,,260,,2,4,2,4,1,2,15
+Vulture,m,Hazel,,None,,71,,175,,4,3,3,3,1,2,16
+Agent X,m,Brown,,None,,72,,215,,2,4,2,4,1,6,19
+Archangel,m,Blue,,Blond,,72,,150,,2,3,4,4,1,3,17
+Beast,m,Blue,,Brown,Bluish-Black,71,,402,,5,5,2,4,1,3,20
+Bishop,m,Brown,Red,Black,,78,,275,,2,2,2,3,2,4,15
+Cyclops,m,Red,,Brown,,73,,185,,3,2,2,2,5,4,18
+Emma Frost,f,Blue,,Blond,,70,,144,,3,5,2,5,5,3,23
+Gambit,m,Red,,Brown,,73,,175,,2,2,2,2,2,3,13
+Jean Grey,f,Green,,Red,,66,,115,,3,2,3,2,5,3,18
+Iceman,m,Brown,,Brown,,68,,145,,2,2,3,3,5,3,18
+Jubilee,f,Blue,,Black,,65,,105,,2,2,2,2,4,2,14
+Nightcrawler,m,Yellow,,Black,,66,,145,,3,2,3,2,1,3,14
+Professer X,m,Blue,,None,,72,,190,,5,1,1,2,5,1,15
+Rogue,f,Green,,Brown,,68,,120,,2,5,3,5,1,4,20
+Shadowcat,f,Hazel,,Brown,,66,,110,,3,2,2,3,1,5,16
+Soldier X,m,Blue,,White,,80,,350,,3,4,2,4,5,6,24
+Storm,f,Blue,,White,,71,,127,,2,2,3,2,5,3,17
+Wolverine,m,Brown,,Black,,63,,195,,2,4,2,4,1,7,20
+Juggernaut,m,Blue,,Red,,73,,900,,2,7,2,7,1,3,22
+Magneto,m,Bluish-Gray,,Silver,,74,,190,,5,2,5,6,5,3,26
+Mystique,f,Yellow,,Red,,70,,125,,3,2,2,4,1,4,16
+Cassandra Nova,f,Blue,,None,,63,,115,,6,1,2,4,5,2,20
+Sabretooth,m,Amber,,Blond,,78,,275,,2,4,2,4,1,6,19
